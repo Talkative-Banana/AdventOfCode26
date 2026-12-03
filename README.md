@@ -3,4 +3,5 @@
 ---
 | Status | Day    | Problem Name         |
 |--------|--------|----------------------|
-| ✔  ✔   | Day 01 | Dusty Shed
+| ✔  ✔   | Day 01 | Dusty Shed           |
+| ✔  ✔   | Day 02 | Fulminating Farmland |
