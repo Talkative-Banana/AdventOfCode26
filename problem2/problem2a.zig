@@ -21,6 +21,8 @@ pub fn main(init: std.process.Init) !void {
 
     // roybgv
     var map = std.AutoHashMap(u8, i32).init(allocator);
+    defer map.deinit();
+
     try map.put('r', 0);
     try map.put('o', 1);
     try map.put('y', 2);
