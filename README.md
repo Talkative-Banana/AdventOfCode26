@@ -5,4 +5,4 @@
 |--------|--------|----------------------|
 | ✔  ✔   | Day 01 | Dusty Shed           |
 | ✔  ✔   | Day 02 | Fulminating Farmland |
-| ✔   -  | Day 03 | Foggy Forest         |
+| ✔  ✔   | Day 03 | Foggy Forest         |
