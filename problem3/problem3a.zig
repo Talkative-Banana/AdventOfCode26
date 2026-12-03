@@ -21,6 +21,7 @@ pub fn main(init: std.process.Init) !void {
     const content = try reader.interface.readAllocShort(allocator, 1024 * 1024);
     defer std.heap.page_allocator.free(content);
 
+    // /n removed from input
     var filteredContent: [1024 * 1024]u8 = undefined;
     var _i: u32 = 0;
     for (content) |c| {
