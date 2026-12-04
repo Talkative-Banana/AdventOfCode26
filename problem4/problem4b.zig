@@ -1,3 +1,4 @@
+// problem 4b
 const std = @import("std");
 const print = std.debug.print;
 
