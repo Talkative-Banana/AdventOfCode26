@@ -7,3 +7,4 @@
 | ✔  ✔   | Day 02 | Fulminating Farmland |
 | ✔  ✔   | Day 03 | Foggy Forest         |
 | ✔  ✔   | Day 04 | Perilous Pier        |
+| ✔  ✔   | Day 05 | Rhythmic Factory     |
