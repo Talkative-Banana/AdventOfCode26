@@ -8,3 +8,4 @@
 | ✔  ✔   | Day 03 | Foggy Forest         |
 | ✔  ✔   | Day 04 | Perilous Pier        |
 | ✔  ✔   | Day 05 | Rhythmic Factory     |
+| ✔  ✔   | Day 06 | Obscured Airfield    |
